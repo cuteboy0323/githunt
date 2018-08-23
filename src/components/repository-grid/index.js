@@ -5,7 +5,7 @@ class RepositoryGrid extends React.Component {
   render() {
     return (
       <div className="repositories-grid">
-        <div className="row repositories-list">
+        <div className="row grid-container">
           <GridItem/>
           <GridItem/>
           <GridItem/>
@@ -23,7 +23,7 @@ class RepositoryGrid extends React.Component {
             </div>
           </div>
         </div>
-        <div className="row repositories-list">
+        <div className="row grid-container">
           <GridItem/>
           <GridItem/>
           <GridItem/>
